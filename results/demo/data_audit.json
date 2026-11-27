@@ -1,0 +1,13 @@
+{
+  "source": "procedural surfaces",
+  "split_seeds": {
+    "train": 41,
+    "cal": 42,
+    "test": 43
+  },
+  "counts": {
+    "train": 384,
+    "cal": 64,
+    "test": 128
+  }
+}

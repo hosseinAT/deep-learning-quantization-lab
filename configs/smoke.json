@@ -1,0 +1,13 @@
+{
+  "seeds": [
+    7
+  ],
+  "bits": [
+    8
+  ],
+  "epochs": 1,
+  "qat_epochs": 1,
+  "train": 8,
+  "calibration": 4,
+  "test": 4
+}

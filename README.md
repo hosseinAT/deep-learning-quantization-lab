@@ -105,8 +105,3 @@ For your own images, follow [DATA_CONTRACT.md](docs/DATA_CONTRACT.md) and use di
 | [German technical guide](docs/TECHNICAL_GUIDE_DE.md) | Derivations, interpretation and interview questions |
 
 Meaningful tests cover asymmetric convolution padding, integer/fake agreement, clipped gradients, zero ranges, uncalibrated observers and packing round trips. The supplied CI workflow can run these checks after publication.
-
-## References
-
-- [Jacob et al., Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference](https://arxiv.org/abs/1712.05877).
-- [PyTorch affine fake quantization](https://docs.pytorch.org/docs/stable/generated/torch.fake_quantize_per_tensor_affine.html).
